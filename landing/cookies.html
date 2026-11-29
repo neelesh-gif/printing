@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Davalath Printers: cookie policy and storage inventory</title>
+<meta name="description" content="Complete list of first-party HTTP-only session cookies and optional preference storage used by Davalath Printers. Zero advertising or analytics cookies.">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f4efe5">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/kl-consent.css">
+<style>
+:root {
+  --p-bg: #f4efe5; --p-surface: #e7dfcf; --p-ink: #29251e; --p-muted: #675e51;
+  --p-accent: #8c6418; --p-accent-ink: #ffffff; --p-action: #8c6418; --p-action-ink: #ffffff;
+  --p-inv-bg: #29251e; --p-inv-surface: #35312a; --p-inv-ink: #f4efe5; --p-inv-muted: #a09b92;
+  --p-inv-accent: #f4efe5; --p-inv-accent-ink: #29251e; --p-inv-action: #f4efe5; --p-inv-action-ink: #29251e;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.018em;
+  --display-tracking-xl: -0.025em;
+  --ly-scale: 1.06;
+}
+.kl-policy-meta { font-size: 14px; color: var(--muted); margin-top: 8px; }
+.kl-cookie-table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 14px; }
+.kl-cookie-table th, .kl-cookie-table td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.kl-cookie-table th { font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.kl-policy-foot { border-top: 1px solid var(--line); padding: 28px 0 64px; margin-top: 32px; }
+.kl-policy-foot__row { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; font-size: 14px; }
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="/"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.5 3h10a9 9 0 0 1 0 18h-10V3zm4 4v10h6a5 5 0 0 0 0-10h-6z"/><circle cx="12.2" cy="12" r="2.4" fill="var(--accent)"/></svg>Davalath Printers</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="/#formats">Formats</a></div>
+      <div class="nav__item"><a class="nav__link" href="/#workflow">Workflow</a></div>
+      <div class="nav__item"><a class="nav__link" href="/#papers">Papers</a></div>
+      <div class="nav__item"><a class="nav__link" href="/support">Support</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__link" id="kl-signin-link" href="/account">Sign in</a>
+      <a class="btn btn--primary" href="/order">Order prints</a>
+    </div>
+  </div>
+</header>
+<main id="top">
+  <section class="section" aria-labelledby="cook-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h1 id="cook-h">Cookie Policy</h1>
+        <p class="t-lead">Davalath Printers sets only first-party functional cookies required for authentication and private order access &mdash; never advertising or cross-site tracking cookies.</p>
+        <p class="kl-policy-meta">Effective: 29 November 2026 &middot; Zero 3rd-party analytics or ad cookies</p>
+      </div>
+      <div style="overflow-x: auto;">
+        <table class="kl-cookie-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Category</th>
+              <th>Purpose &amp; Security Flags</th>
+              <th>Retention</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>kl_customer_session</code></td>
+              <td>Strictly Necessary</td>
+              <td>HMAC-SHA256 signed <code>HttpOnly</code>, <code>SameSite=Lax</code> cookie preserving sign-in state across Overview, Studio, and Order History.</td>
+              <td>7 days (or Sign Out)</td>
+            </tr>
+            <tr>
+              <td><code>kl_order_grants</code></td>
+              <td>Strictly Necessary</td>
+              <td>HMAC-SHA256 signed <code>HttpOnly</code> cookie authorizing private access to guest orders created in your browser session.</td>
+              <td>7 days</td>
+            </tr>
+            <tr>
+              <td><code>kl_admin_session</code></td>
+              <td>Strictly Necessary (Admin Portal)</td>
+              <td>HMAC-SHA256 signed <code>HttpOnly</code>, <code>SameSite=Strict</code> cookie restricted strictly to the separate Admin Operations Portal.</td>
+              <td>8 hours (or Sign Out)</td>
+            </tr>
+            <tr>
+              <td><code>kl_cookie_consent</code> / <code>kl_cookie_consent_v1</code></td>
+              <td>Consent Record</td>
+              <td>Records whether you selected Essential-only cookies or accepted optional light/dark preference storage.</td>
+              <td>180 days</td>
+            </tr>
+            <tr>
+              <td><code>kl_theme</code> (<code>localStorage</code>)</td>
+              <td>Optional Preference</td>
+              <td>Remembers light or dark colour-theme choice inside Customer Studio when preference storage is enabled.</td>
+              <td>Until cleared</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div style="margin-top: 24px;">
+        <button type="button" class="btn btn--primary" data-kl-cookie-open>Open Cookie Preferences Banner</button>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="kl-policy-foot">
+  <div class="wrap kl-policy-foot__row">
+    <div class="footer__legal-links">
+      <span>&copy; 2026 Davalath Printers &middot; Peenya Industrial Estate, Bengaluru</span>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="refund.html">Refunds</a>
+      <a href="cookies.html">Cookies</a>
+      <a href="credits.html">Licenses</a>
+      <a href="/privacy-request">Delete data</a>
+      <a href="/unsubscribe">Unsubscribe</a>
+    </div>
+    <button type="button" class="kl-cookie-manage-link" data-kl-cookie-open>Cookie settings</button>
+  </div>
+</footer>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script src="assets/kl-auth.js" defer></script>
+<script src="assets/kl-consent.js" defer></script>
+</body>
+</html>

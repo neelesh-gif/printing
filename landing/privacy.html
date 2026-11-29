@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Davalath Printers: privacy policy and data protection</title>
+<meta name="description" content="Privacy Policy for Davalath Printers: data minimization, encryption at rest, 18+ age rule, zero 3rd-party SDK trackers, email unsubscribe, and data deletion requests.">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f4efe5">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/kl-consent.css">
+<style>
+:root {
+  --p-bg: #f4efe5; --p-surface: #e7dfcf; --p-ink: #29251e; --p-muted: #675e51;
+  --p-accent: #8c6418; --p-accent-ink: #ffffff; --p-action: #8c6418; --p-action-ink: #ffffff;
+  --p-inv-bg: #29251e; --p-inv-surface: #35312a; --p-inv-ink: #f4efe5; --p-inv-muted: #a09b92;
+  --p-inv-accent: #f4efe5; --p-inv-accent-ink: #29251e; --p-inv-action: #f4efe5; --p-inv-action-ink: #29251e;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.018em;
+  --display-tracking-xl: -0.025em;
+  --ly-scale: 1.06;
+}
+.kl-policy-meta { font-size: 14px; color: var(--muted); margin-top: 8px; }
+.kl-policy-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.kl-policy-foot { border-top: 1px solid var(--line); padding: 28px 0 64px; margin-top: 32px; }
+.kl-policy-foot__row { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; font-size: 14px; }
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="/"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.5 3h10a9 9 0 0 1 0 18h-10V3zm4 4v10h6a5 5 0 0 0 0-10h-6z"/><circle cx="12.2" cy="12" r="2.4" fill="var(--accent)"/></svg>Davalath Printers</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="/#formats">Formats</a></div>
+      <div class="nav__item"><a class="nav__link" href="/#workflow">Workflow</a></div>
+      <div class="nav__item"><a class="nav__link" href="/#papers">Papers</a></div>
+      <div class="nav__item"><a class="nav__link" href="/support">Support</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__link" id="kl-signin-link" href="/account">Sign in</a>
+      <a class="btn btn--primary" href="/order">Order prints</a>
+    </div>
+  </div>
+</header>
+<main id="top">
+  <section class="section" aria-labelledby="priv-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h1 id="priv-h">Privacy Policy</h1>
+        <p class="t-lead">How Davalath Printers collects only strictly necessary print-fulfilment information, protects it at rest, and honours deletion and email preferences.</p>
+        <p class="kl-policy-meta">Effective: 29 November 2026 &middot; Business Entity: Davalath Printers (Commercial Digital &amp; Offset Print Studio), Peenya Industrial Estate, Bengaluru, Karnataka, India</p>
+      </div>
+      <div class="faq">
+        <div class="faq__item">
+          <h3>1. Business identity &amp; privacy contact</h3>
+          <p>Davalath Printers operates from Peenya Industrial Estate, Bengaluru, Karnataka, India (Mon&ndash;Sat, 09:00&ndash;20:30 IST). Contact the privacy and grievance desk via <a href="/support">Support &amp; Help Desk</a>, write via our <a href="mailto:press@davalathprinters.example">press desk email</a>, or submit an erasure ticket via <a href="/privacy-request">Data Deletion Request</a>. Statutory tax/GSTIN registration identifiers appear on live commercial production invoices once deployed publicly.</p>
+        </div>
+        <div class="faq__item">
+          <h3>2. Strict data minimization (only what we need)</h3>
+          <p><strong>Print Orders:</strong> Print specifications, uploaded file (validated by extension &amp; binary magic signature, up to 50 MB), recipient name, phone number, optional email, and delivery city/street. <strong>Customer Accounts:</strong> Name, phone, email, chosen avatar icon, and a salted <code>scrypt</code> password hash (never plaintext passwords). <strong>Public Feedback:</strong> Display name, rating, category, and review text only &mdash; we do not collect emails on public review forms.</p>
+        </div>
+        <div class="faq__item">
+          <h3>3. Storage security &amp; isolated encryption</h3>
+          <p>Phone numbers, email addresses, and delivery street addresses are encrypted at rest with authenticated Fernet (AES + HMAC) inside SQLite WAL storage, keyed via external secrets. Passwords are hashed using salted <code>scrypt</code>. Session cookies use <code>HttpOnly</code> HMAC-SHA256 tokens, strict origin CSRF protection, rate limiting, and non-public Admin access.</p>
+        </div>
+        <div class="faq__item">
+          <h3>4. Zero 3rd-party SDKs, ad networks, or external fonts</h3>
+          <p>Davalath Printers embeds zero third-party analytics scripts, advertising pixels, external CDN scripts, or off-site telemetry SDKs. Typography fonts are self-hosted from this origin under SIL Open Font License 1.1. No data is sold, rented, or shared with ad brokers.</p>
+        </div>
+        <div class="faq__item">
+          <h3>5. Children&rsquo;s privacy &amp; age consent (18+ rule)</h3>
+          <p>Our services are intended exclusively for adults aged 18 years or older, or minors ordering strictly with verifiable parent or legal-guardian permission. We do not knowingly collect personal information from children under 18. If a minor has submitted data without guardian permission, submit a <a href="/privacy-request">Data Deletion Request</a> immediately so our studio can erase the records and uploaded files.</p>
+        </div>
+        <div class="faq__item">
+          <h3>6. Your rights: unsubscribe, deletion &amp; account erasure</h3>
+          <p>You may unsubscribe from non-essential emails anytime in one click via <a href="/unsubscribe">Email Unsubscribe</a> or your Account Profile preferences. You may immediately delete your account and anonymize orders inside <a href="/account?tab=profile">My Profile</a>, or file a verified guest erasure request at <a href="/privacy-request">Delete My Data</a>.</p>
+        </div>
+      </div>
+      <div class="kl-policy-actions">
+        <a class="btn btn--primary" href="/privacy-request">Request Data Deletion</a>
+        <a class="btn btn--secondary" href="/unsubscribe">Unsubscribe from Emails</a>
+        <button type="button" class="btn btn--secondary" data-kl-cookie-open>Manage Cookie Preferences</button>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="kl-policy-foot">
+  <div class="wrap kl-policy-foot__row">
+    <div class="footer__legal-links">
+      <span>&copy; 2026 Davalath Printers &middot; Peenya Industrial Estate, Bengaluru</span>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="refund.html">Refunds</a>
+      <a href="cookies.html">Cookies</a>
+      <a href="credits.html">Licenses</a>
+      <a href="/privacy-request">Delete data</a>
+      <a href="/unsubscribe">Unsubscribe</a>
+    </div>
+    <button type="button" class="kl-cookie-manage-link" data-kl-cookie-open>Cookie settings</button>
+  </div>
+</footer>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script src="assets/kl-auth.js" defer></script>
+<script src="assets/kl-consent.js" defer></script>
+</body>
+</html>

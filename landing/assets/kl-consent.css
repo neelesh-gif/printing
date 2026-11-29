@@ -1,0 +1,226 @@
+:focus-visible {
+  outline: 2px solid #8c6418;
+  outline-offset: 2px;
+}
+
+footer.kl-policy-foot {
+  padding-bottom: 132px;
+}
+
+.nav__logo svg {
+  flex: none;
+}
+
+@media (max-width: 639px) {
+  .nav__logo svg {
+    height: 20px;
+    width: 20px;
+  }
+}
+
+@media (max-width: 375px) {
+  .nav .nav__bar {
+    gap: 6px;
+  }
+  .nav .nav__logo {
+    font-size: 14.5px;
+    gap: 5px;
+  }
+  .nav .nav__logo svg {
+    width: 17px;
+    height: 17px;
+  }
+  .nav:not(.is-open) .nav__actions .btn {
+    padding-inline: 10px;
+  }
+}
+
+.kl-hero-cookie {
+  margin-top: 10px;
+  font-size: var(--t-small, 14px);
+  line-height: 1.5;
+  color: var(--muted, #675e51);
+}
+
+.kl-cookie-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  z-index: 95;
+  background: var(--bg, #f4efe5);
+  color: var(--ink, #29251e);
+  border-top: 1px solid rgba(41, 37, 30, 0.22);
+  box-shadow: 0 -10px 30px rgba(41, 37, 30, 0.08);
+  padding: 14px 0;
+  font-family: var(--font-text, "Hanken Grotesk", system-ui, sans-serif);
+}
+
+[data-theme="dark"] .kl-cookie-banner {
+  background: #171511;
+  color: #f4efe5;
+  border-top-color: rgba(244, 239, 229, 0.18);
+}
+
+.kl-cookie-banner__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.kl-cookie-banner__text {
+  flex: 1 1 420px;
+  font-size: 14px;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.kl-cookie-banner__text strong {
+  font-weight: 600;
+}
+
+.kl-cookie-banner__text a {
+  color: var(--accent, #8c6418);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.kl-cookie-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.kl-cookie-banner__actions > .btn,
+.kl-cookie-banner__actions > .kl-btn {
+  flex-shrink: 0;
+}
+
+.kl-cookie-manage-link {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.kl-land-profile {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.kl-land-profile__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 12px 0 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong, rgba(41, 37, 30, 0.22));
+  background: var(--surface, #e7dfcf);
+  color: var(--ink, #29251e);
+  font: 500 14px/1 var(--font-text, "Hanken Grotesk", system-ui, sans-serif);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.kl-land-profile__btn:hover {
+  border-color: var(--accent, #8c6418);
+}
+
+.kl-land-profile__btn img {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: block;
+}
+
+.kl-land-profile__menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 60;
+  min-width: 248px;
+  padding: 8px;
+  border-radius: var(--r-md, 10px);
+  border: 1px solid var(--line-strong, rgba(41, 37, 30, 0.22));
+  background: var(--bg, #f4efe5);
+  box-shadow: 0 16px 36px -14px rgb(41 37 30 / 0.24);
+  display: grid;
+  gap: 2px;
+}
+
+.kl-land-profile__menu[hidden] {
+  display: none;
+}
+
+.kl-land-profile__meta {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line, rgba(41, 37, 30, 0.14));
+  margin-bottom: 4px;
+}
+
+.kl-land-profile__meta strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink, #29251e);
+}
+
+.kl-land-profile__meta span {
+  display: block;
+  font-size: 12px;
+  color: var(--muted, #675e51);
+  overflow-wrap: anywhere;
+}
+
+.kl-land-profile__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: var(--r-sm, 6px);
+  border: 0;
+  background: transparent;
+  color: var(--ink, #29251e);
+  font: 500 14px/1.2 var(--font-text, "Hanken Grotesk", system-ui, sans-serif);
+  text-decoration: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.kl-land-profile__item:hover {
+  background: var(--surface, #e7dfcf);
+}
+
+.kl-land-profile__item--danger {
+  color: #a12c2c;
+}
+
+@media (max-width: 639px) {
+  .kl-cookie-banner {
+    padding: 12px 0;
+  }
+  .kl-cookie-banner__actions {
+    width: 100%;
+  }
+  .kl-cookie-banner__actions > .btn,
+  .kl-cookie-banner__actions > .kl-btn {
+    flex: 1 1 0;
+  }
+  .footer__legal-links a,
+  .footer__legal-links button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}

@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Davalath Printers: commercial printing for teams and students across India</title>
+<meta name="description" content="Online print studio in Bengaluru offering loose sheets, bound books, flyers, brochures, posters, certificates, and cards on 75 to 250 GSM paper from ₹1.50 a sheet.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Davalath Printers: commercial printing for teams and students across India">
+<meta property="og:description" content="Online print studio in Bengaluru for sheets, books, brochures, posters, and cards on 75 to 250 GSM paper.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f4efe5">
+<!-- <link rel="canonical" href="https://davalathprinters.example/"> -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<link rel="stylesheet" href="assets/kl-consent.css">
+<style>
+:root {
+  --p-bg: #f4efe5; --p-surface: #e7dfcf; --p-ink: #29251e; --p-muted: #675e51;
+  --p-accent: #8c6418; --p-accent-ink: #ffffff; --p-action: #8c6418; --p-action-ink: #ffffff;
+  --p-inv-bg: #29251e; --p-inv-surface: #35312a; --p-inv-ink: #f4efe5; --p-inv-muted: #a09b92;
+  --p-inv-accent: #f4efe5; --p-inv-accent-ink: #29251e; --p-inv-action: #f4efe5; --p-inv-action-ink: #29251e;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-text: "Hanken Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.018em;
+  --display-tracking-xl: -0.025em;
+  --ly-scale: 1.06;
+}
+#formats { --head-gap: 24px; }
+#formats .rows > li { padding-block: 6px; }
+#formats .rows > li p { margin-top: 2px; line-height: 1.35; }
+#papers { --head-gap: 24px; }
+#papers .rows > li { padding-block: 10px; }
+#papers .rows > li small { display: block; margin-top: 2px; font-size: var(--t-small); font-weight: 400; color: var(--muted); }
+#papers .rows__value { max-width: none; white-space: nowrap; }
+#papers .rows > li p { margin-top: 2px; }
+.papers__photo { height: min(520px, var(--ly-fit)); }
+.nav__link[aria-current="location"] { color: var(--accent); text-decoration: underline; text-underline-offset: 6px; }
+.closing__cta.close--type .btn { align-self: flex-start; }
+#contact .closing__cta.grid { display: grid; }
+#contact .grid { column-gap: var(--gutter); }
+@media (min-width: 1024px) {
+  #formats .rows > li { padding-block: 10px; }
+  main #workflow[data-moment="pinned-chapters"].is-live > .mo-pc__grid { padding-top: var(--padt); align-content: stretch; align-items: stretch; }
+  main #workflow[data-moment="pinned-chapters"].is-live .mo-pc__text { display: flex; flex-direction: column; min-height: calc(100svh - var(--padt) - var(--padb)); }
+  main #workflow[data-moment="pinned-chapters"].is-live .mo-pc__text > .btn-row { margin-top: auto; padding-top: var(--s-4); }
+  main #workflow[data-moment="pinned-chapters"].is-live .mo-pc__visuals { aspect-ratio: auto; height: calc(100svh - var(--padt) - var(--padb)); max-height: none; }
+  #papers .wrap.grid { grid-template-rows: minmax(0, 1fr); height: calc(100svh - var(--padt) - var(--padb)); align-items: stretch; }
+  #papers .wrap.grid > .span-6 { display: flex; flex-direction: column; min-height: 0; height: 100%; }
+  #papers .btn-row { margin-top: auto !important; padding-top: var(--s-4); }
+  #papers .papers__photo { height: 100%; max-height: none; }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  main > #workflow[data-moment="pinned-chapters"].is-live > .mo-pc__grid { flex: none; height: 100svh; }
+  #formats .rows > li { padding-block: 6px; }
+}
+@media (min-width: 1280px) {
+  #formats .rows > li { padding-block: 11px; }
+  #papers .rows > li { padding-block: 12px; }
+}
+@media (max-width: 1023px) {
+  #formats .fill { flex: none; height: auto; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  #formats { --head-gap: 16px; --padt: 96px; --padb: 48px; }
+  #formats .rows > li { padding-block: 4px; }
+  #formats .frame--fill { width: 100%; height: 225px; margin-top: var(--s-4); }
+  .papers__photo { width: 100%; height: 260px; margin-top: var(--s-5); }
+  main > #workflow[data-moment="pinned-chapters"][data-moment]:not(.is-live) { --h: 1; }
+  #workflow .mo-pc__grid { gap: var(--s-5); }
+  #workflow .mo-pc__text { gap: var(--s-4); }
+  #workflow .mo-pc__steps { gap: var(--s-4); }
+  #workflow .mo-pc__step { padding-top: var(--s-4); }
+  #workflow .mo-pc__visual > img { max-height: 160px; }
+  footer#contact { --padt: 60px; --padb: 78px; }
+  footer#contact > .wrap { row-gap: var(--s-4); }
+  footer#contact .closing__cta.grid { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); row-gap: var(--s-4); }
+  footer#contact .closing__cta > .span-6:first-child { grid-column: 1 / span 6; }
+  footer#contact .closing__cta > .span-6.start-7 { grid-column: 7 / -1; }
+  footer#contact .closing__cta .rows > li { padding-block: 8px; }
+  footer#contact .closing__links { gap: var(--s-4); }
+}
+@media (max-width: 639px) {
+  .hero--photo { --hgap: 28px; --hpadb: 14px; }
+  #formats { --head-gap: 4px; --padt: 24px; --padb: 48px; }
+  #formats .section-head h2 { font-size: clamp(22px, 5.8vw, 24px); }
+  #formats .rows > li { padding-block: 2px; gap: 0 var(--s-3); }
+  #formats .rows > li p { margin-top: 0; font-size: 12px; line-height: 1.2; }
+  #formats .frame--fill { width: 100%; height: 66px !important; flex: none; margin-top: var(--s-1); }
+  main > #workflow[data-moment="pinned-chapters"][data-moment]:not(.is-live) { --hm: 2; min-height: calc(var(--hm, 2) * 100vh); min-height: calc(var(--hm, 2) * 100lvh); }
+  #workflow .mo-pc__grid { padding-bottom: var(--s-3); }
+  #workflow .mo-pc__text { gap: var(--s-6); }
+  #workflow .mo-pc__steps { gap: var(--s-8); }
+  #workflow .mo-pc__step { padding-top: var(--s-4); padding-bottom: var(--s-3); }
+  #workflow .mo-pc__visual > img { aspect-ratio: 4 / 3; max-height: 290px; }
+  #papers { --head-gap: 12px; }
+  #papers .section-head h2 { font-size: clamp(22px, 5.8vw, 24px); }
+  #workflow h2, footer#contact .closing__cta .section-head h2 { font-size: clamp(22px, 5.8vw, 24px); }
+  #papers .section-head p { margin-top: 4px; font-size: 14px; line-height: 1.3; }
+  #papers .rows > li { padding-block: 4px; gap: 0 var(--s-3); }
+  #papers .rows > li small { display: inline; margin-left: 6px; font-weight: 400; font-size: 13px; color: var(--muted); }
+  #papers .btn-row { margin-top: var(--s-3) !important; }
+  .papers__photo { width: 100%; height: 170px; margin-top: var(--s-3); }
+  footer#contact .closing__cta.grid { display: flex; flex-direction: column; gap: var(--s-5); }
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
+</head>
+<body>
+<!-- type: service
+     deal: hero photo, nav nav-mega, close close-type, footer footer-columns, rhythm space, buttons solid, mark arc
+     moments: pinned-chapters in #workflow -->
+
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.5 3h10a9 9 0 0 1 0 18h-10V3zm4 4v10h6a5 5 0 0 0 0-10h-6z"/><circle cx="12.2" cy="12" r="2.4" fill="var(--accent)"/></svg>Davalath Printers</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#formats">Formats <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-4">
+              <p class="t-label">Documents &amp; books</p>
+              <a href="/order?type=sheets">Loose sheets<span>75 to 120 GSM from ₹1.50</span></a>
+              <a href="/order?type=books">Bound books<span>Spiral, wiro, or hardcover</span></a>
+              <a href="/order?type=certificates">Award certificates<span>120 GSM textured ivory</span></a>
+            </div>
+            <div class="menu-col span-4">
+              <p class="t-label">Marketing &amp; display</p>
+              <a href="/order?type=pamphlets">Pamphlets and flyers<span>130 GSM glossy CMYK sheets</span></a>
+              <a href="/order?type=brochures">Folded brochures<span>Saddle-stitched booklets</span></a>
+              <a href="/order?type=posters">Display posters<span>250 GSM A3 matte stock</span></a>
+            </div>
+            <div class="menu-col span-4">
+              <p class="t-label">Cards &amp; finishing</p>
+              <a href="/order?type=cards">Invitation cards<span>250 GSM heavy trim card</span></a>
+              <a href="#papers">Paper substrates<span>Compare all five GSM stocks</span></a>
+              <a href="#workflow">Production workflow<span>Configure, upload, and track</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#workflow">Workflow</a></div>
+      <div class="nav__item"><a class="nav__link" href="#papers">Papers</a></div>
+      <div class="nav__item"><a class="nav__link" href="/support">Support</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__link" id="kl-signin-link" href="/account">Sign in</a>
+      <a class="btn btn--primary" href="/order">Order prints</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--photo" data-enter data-calm="left" aria-labelledby="hero-h">
+    <picture class="hero__bg">
+      <source media="(max-width: 639px)" srcset="assets/img/hero-press-phone.webp">
+      <img src="assets/img/hero-press.webp" alt="Commercial digital printing press and stacked bound volumes on an oak workbench in Bengaluru" style="--ly-pos: 75% 50%; --ly-pos-phone: 55% 50%" width="1920" height="1072" fetchpriority="high" data-source="client" data-subject="press">
+    </picture>
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Bengaluru printing press</h1>
+        <p class="hero__lead">Order loose sheets, bound books, brochures, posters, and cards from ₹1.50 a sheet on 75 to 250 GSM paper.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="/order">Order prints</a>
+          <a class="btn btn--secondary" href="#formats">See formats</a>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="formats" aria-labelledby="formats-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="formats-h">7 printing formats and rates. <span class="muted">Matched paper defaults.</span></h2>
+      </div>
+      <div class="grid grid--top fill" data-peek>
+        <ul class="rows span-6">
+          <li data-peek-to="sheets" tabindex="0">
+            <span class="rows__name"><a class="link" href="/order?type=sheets">Loose sheets</a></span>
+            <p>75–120 GSM notes and handouts.</p>
+            <span class="rows__value">₹1.50 / sheet</span>
+          </li>
+          <li data-peek-to="books" tabindex="0">
+            <span class="rows__name"><a class="link" href="/order?type=books">Bound books</a></span>
+            <p>Spiral, wiro, or hardcover.</p>
+            <span class="rows__value">From ₹1.50</span>
+          </li>
+          <li data-peek-to="pamphlets" tabindex="0">
+            <span class="rows__name"><a class="link" href="/order?type=pamphlets">Pamphlets and flyers</a></span>
+            <p>130 GSM glossy A5 color.</p>
+            <span class="rows__value">₹4.50 / sheet</span>
+          </li>
+          <li data-peek-to="brochures" tabindex="0">
+            <span class="rows__name"><a class="link" href="/order?type=brochures">Brochures and menus</a></span>
+            <p>Saddle-stitched booklets.</p>
+            <span class="rows__value">₹6.00 / sheet</span>
+          </li>
+          <li data-peek-to="posters" tabindex="0">
+            <span class="rows__name"><a class="link" href="/order?type=posters">Display posters</a></span>
+            <p>250 GSM A3 wall prints.</p>
+            <span class="rows__value">₹18.00 / poster</span>
+          </li>
+          <li data-peek-to="certificates" tabindex="0">
+            <span class="rows__name"><a class="link" href="/order?type=certificates">Official certificates</a></span>
+            <p>120 GSM textured ivory.</p>
+            <span class="rows__value">₹10.00 / sheet</span>
+          </li>
+          <li data-peek-to="cards" tabindex="0">
+            <span class="rows__name"><a class="link" href="/order?type=cards">Cards and invitations</a></span>
+            <p>250 GSM thick matte stock.</p>
+            <span class="rows__value">₹12.00 / card</span>
+          </li>
+        </ul>
+        <div class="frame frame--photo frame--fill span-6 start-7">
+          <img class="frame__img" data-peek-for="sheets" src="assets/img/format-sheets.webp" srcset="assets/img/format-sheets-640.webp 640w, assets/img/format-sheets.webp 1200w" sizes="(max-width: 639px) 640px, 1200px" width="1200" height="896" alt="Stacked loose white and ivory printing sheets beside a brass gauge" loading="lazy" data-source="client" data-subject="sheets">
+          <img class="frame__img" data-peek-for="books" src="assets/img/format-books.webp" srcset="assets/img/format-books-640.webp 640w, assets/img/format-books.webp 1200w" sizes="(max-width: 639px) 640px, 1200px" width="1200" height="896" alt="Spiral coil, twin-loop wiro, and softcover bound manuals on stone" loading="lazy" data-source="client" data-subject="books" hidden>
+          <img class="frame__img" data-peek-for="pamphlets" src="assets/img/format-pamphlets.webp" srcset="assets/img/format-pamphlets-640.webp 640w, assets/img/format-pamphlets.webp 1200w" sizes="(max-width: 639px) 640px, 1200px" width="1200" height="896" alt="Glossy 130 GSM tri-fold pamphlets fanned on an oak table" loading="lazy" data-source="client" data-subject="pamphlets" hidden>
+          <img class="frame__img" data-peek-for="brochures" src="assets/img/format-brochures.webp" srcset="assets/img/format-brochures-640.webp 640w, assets/img/format-brochures.webp 1200w" sizes="(max-width: 639px) 640px, 1200px" width="1200" height="896" alt="Saddle-stitched glossy brochure lying open with dual wire staples" loading="lazy" data-source="client" data-subject="brochures" hidden>
+          <img class="frame__img" data-peek-for="posters" src="assets/img/format-posters.webp" srcset="assets/img/format-posters-640.webp 640w, assets/img/format-posters.webp 1200w" sizes="(max-width: 639px) 640px, 1200px" width="1200" height="896" alt="Large 250 GSM matte posters weighted at the corners with brass cylinders" loading="lazy" data-source="client" data-subject="posters" hidden>
+          <img class="frame__img" data-peek-for="certificates" src="assets/img/format-certificates.webp" srcset="assets/img/format-certificates-640.webp 640w, assets/img/format-certificates.webp 1200w" sizes="(max-width: 639px) 640px, 1200px" width="1200" height="896" alt="120 GSM textured ivory certificate stack with blind emboss border and gold seal" loading="lazy" data-source="client" data-subject="certificates" hidden>
+          <img class="frame__img" data-peek-for="cards" src="assets/img/format-cards.webp" srcset="assets/img/format-cards-640.webp 640w, assets/img/format-cards.webp 1200w" sizes="(max-width: 639px) 640px, 1200px" width="1200" height="896" alt="Heavy 250 GSM matte invitation cards beside a steel ruler and brass caliper" loading="lazy" data-source="client" data-subject="cards" hidden>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="workflow" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="workflow-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="workflow-h">Print workflow in 3 steps</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>1. Paper GSM, size, and binding</h3>
+            <p>Set sheet counts from 1 to 50,000, choose black laser or CMYK ink, pick single or duplex sides, and review live 12% GST pricing.</p>
+            <figure class="mo-pc__visual"><img src="assets/img/photo-d184.webp" srcset="assets/img/photo-d184-500.webp 500w, assets/img/photo-d184-960.webp 960w, assets/img/photo-d184.webp 1280w" sizes="(max-width: 639px) 500px, 1280px" alt="Macro of twin-loop wire binding passing through heavy squared paper sheets" width="1280" height="853" loading="lazy" data-source="library-057" data-subject="desk"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>2. Document upload up to 50 MB</h3>
+            <p>Attach PDF, Word, PowerPoint, Excel, or image files, add cover or trim instructions, and enter your delivery city across India.</p>
+            <figure class="mo-pc__visual"><img src="assets/img/photo-d183.webp" srcset="assets/img/photo-d183-500.webp 500w, assets/img/photo-d183-960.webp 960w, assets/img/photo-d183.webp 1280w" sizes="(max-width: 639px) 500px, 1280px" alt="Open bound blank volume resting on a dark timber press table" width="1280" height="853" loading="lazy" data-source="library-057" data-subject="desk"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>3. Payment and live tracking</h3>
+            <p>Confirm settlement online or 50% advance for cash on delivery to download your GST PDF receipt and follow press progress in Order History.</p>
+            <figure class="mo-pc__visual"><img src="assets/img/photo-c877.webp" srcset="assets/img/photo-c877-500.webp 500w, assets/img/photo-c877-960.webp 960w, assets/img/photo-c877.webp 1280w" sizes="(max-width: 639px) 500px, 1280px" alt="Finished printed book edges stacked tightly prior to parcel dispatch" width="1280" height="853" loading="lazy" data-source="library-057" data-subject="desk"></figure>
+          </li>
+        </ol>
+        <div class="btn-row"><a class="btn btn--secondary" href="/order">Configure print job</a></div>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+
+  <section class="section" id="papers" aria-labelledby="papers-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="papers-h">5 paper weights and binding fees.</h2>
+          <p>Binding runs ₹15 to ₹320 per copy, plus 12% GST on the total invoice.</p>
+        </div>
+        <ul class="rows">
+          <li><span class="rows__name">75 GSM Maplitho<small>Notes, contracts</small></span><span class="rows__value">Included base</span></li>
+          <li><span class="rows__name">100 GSM Bond<small>Office reports</small></span><span class="rows__value">+₹0.80 / sheet</span></li>
+          <li><span class="rows__name">120 GSM Textured Ivory<small>Award certificates</small></span><span class="rows__value">+₹1.60 / sheet</span></li>
+          <li><span class="rows__name">130 GSM Glossy Art<small>Glossy flyers</small></span><span class="rows__value">+₹2.20 / sheet</span></li>
+          <li><span class="rows__name">250 GSM Heavy Matte<small>Covers, posters</small></span><span class="rows__value">+₹3.80 / sheet</span></li>
+        </ul>
+        <div class="btn-row" style="margin-top: var(--s-5);">
+          <a class="btn btn--secondary" href="/order?material=ivory_120">Configure paper stock</a>
+        </div>
+      </div>
+      <div class="frame frame--photo papers__photo span-6 start-7">
+        <img class="frame__img" src="assets/img/papers-swatch.webp" srcset="assets/img/papers-swatch-640.webp 640w, assets/img/papers-swatch.webp 1200w" sizes="(max-width: 639px) 640px, 1200px" width="1200" height="896" alt="Five paper stocks from 75 GSM maplitho to 250 GSM kraft beside spiral and brass twin-loop coils" loading="lazy" decoding="async" data-source="client" data-subject="papers">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing g2m" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type grid grid--top">
+      <div class="span-6 stack-4">
+        <div class="section-head">
+          <h2 id="close-h">Order prints for your next run</h2>
+          <p>Standard courier ships free from ₹999; counter pickup is free at our Peenya press.</p>
+        </div>
+        <div class="btn-row"><a class="btn btn--primary" href="/order">Order prints</a></div>
+      </div>
+      <ul class="rows rows--spec span-6 start-7">
+        <li><span class="rows__name">Courier dispatch</span><span class="rows__value">Free ≥ ₹999 (₹60 below)</span></li>
+        <li><span class="rows__name">Priority press queue</span><span class="rows__value">Next-day est. · ₹150 flat</span></li>
+        <li><span class="rows__name">COD advance</span><span class="rows__value">50% online, 50% delivery</span></li>
+        <li><span class="rows__name">Tax &amp; receipt</span><span class="rows__value">12% GST + PDF receipt</span></li>
+      </ul>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2.5 3h10a9 9 0 0 1 0 18h-10V3zm4 4v10h6a5 5 0 0 0 0-10h-6z"/><circle cx="12.2" cy="12" r="2.4" fill="var(--accent)"/></svg>Davalath Printers</a>
+          <p class="footer__lede">Davalath Printers &middot; Print Studio, Peenya Industrial Estate, Bengaluru, India (18+).</p>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Formats</h3>
+          <ul>
+            <li><a href="/order?type=sheets">Loose sheets</a></li>
+            <li><a href="/order?type=books">Bound books</a></li>
+            <li><a href="/order?type=brochures">Brochures</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Policies</h3>
+          <ul>
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="terms.html">Terms of service</a></li>
+            <li><a href="refund.html">Refund policy</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Your Data</h3>
+          <ul>
+            <li><a href="cookies.html">Cookie policy</a></li>
+            <li><a href="/privacy-request">Delete my data</a></li>
+            <li><a href="/unsubscribe">Unsubscribe emails</a></li>
+          </ul>
+        </div>
+        <div class="span-2 footer__col">
+          <h3>Press Desk</h3>
+          <ul>
+            <li>Mon&ndash;Sat 09:00&ndash;20:30</li>
+            <li><a href="cookies.html" data-kl-cookie-open>Cookie settings</a></li>
+            <li><a href="mailto:press@davalathprinters.example">Email press desk</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Davalath Printers</span>
+        <div class="socials"></div>
+        <a class="credits" href="credits.html">Font, image &amp; SDK licenses</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script src="assets/kl-auth.js" defer></script>
+<script src="assets/kl-consent.js" defer></script>
+</body>
+</html>
